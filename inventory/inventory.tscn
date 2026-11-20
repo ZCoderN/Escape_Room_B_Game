@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5dvwl61nlee8"]
+
+[ext_resource type="Texture2D" uid="uid://cas7tb7d42hp0" path="res://assets/inventory.png" id="1_62wf1"]
+[ext_resource type="Script" uid="uid://dljklkhgbcqy4" path="res://inventory/inventory.gd" id="1_qse2j"]
+
+[node name="Inventory" type="CanvasLayer"]
+script = ExtResource("1_qse2j")
+
+[node name="InventoryBar" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Background" type="TextureRect" parent="InventoryBar"]
+layout_mode = 0
+offset_left = 187.0
+offset_top = -531.0
+offset_right = 1467.0
+offset_bottom = 189.0
+texture = ExtResource("1_62wf1")
+stretch_mode = 6
+
+[node name="Items" type="HBoxContainer" parent="InventoryBar"]
+layout_mode = 0
+offset_left = 775.0
+offset_top = 81.0
+offset_right = 971.0
+offset_bottom = 181.0
